@@ -61,12 +61,12 @@
         <p>"Agriculture is the most healthful, most useful, and most noble employment of man." – George Washington</p>
         <p>"Farming is a profession of hope." – Brian Brett</p>
         {% if user.is_authenticated %}
-            <button><a href="{% url 'about_us' %}">about us</a></button>
+            <button><a href="{% url 'about_us' %}">About us</a></button>
             <button ><a href="{% url 'recommend_crop' %}">Crop Recommend</a></button>
             <button ><a href="{% url 'history' %}">History</a></button>
-            <button ><a href="{% url 'logout' %}">logout</a></button>
+            <button ><a href="{% url 'logout' %}">Logout</a></button>
         {% else %}
-            <button><a href="{% url 'about_us' %}">about us</a></button>
+            <button><a href="{% url 'about_us' %}">About us</a></button>
             <button ><a href="{% url 'signup' %}">Signup & Login</a></button>
             <button ><a href="{% url 'login' %}">Login</a></button>
         {% endif %}
